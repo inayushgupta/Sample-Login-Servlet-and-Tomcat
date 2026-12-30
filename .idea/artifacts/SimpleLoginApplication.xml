@@ -1,0 +1,13 @@
+<component name="ArtifactManager">
+  <artifact type="war" name="SimpleLoginApplication">
+    <output-path>$PROJECT_DIR$/out/artifacts/SimpleLoginApplication</output-path>
+    <root id="archive" name="SimpleLoginApplication.war">
+      <element id="javaee-facet-resources" facet="SImpleLoginValidation/web/MyWeb" />
+      <element id="directory" name="WEB-INF">
+        <element id="directory" name="classes">
+          <element id="module-output" name="SImpleLoginValidation" />
+        </element>
+      </element>
+    </root>
+  </artifact>
+</component>

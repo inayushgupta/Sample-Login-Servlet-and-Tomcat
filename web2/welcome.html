@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f4f5f7;
+        }
+
+        .welcome-card {
+            background: #ffffff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            width: 100%;
+            max-width: 380px;
+            text-align: center;
+        }
+
+        .status-badge {
+            display: inline-block;
+            background-color: #ecfdf5;
+            color: #047857;
+            border: 1px solid #a7f3d0;
+            padding: 0.25rem 0.75rem;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        .welcome-card h2 {
+            margin: 0 0 0.5rem;
+            font-size: 1.5rem;
+            color: #1f2937;
+        }
+
+        .welcome-card p {
+            margin: 0 0 1.5rem;
+            font-size: 0.95rem;
+            color: #4b5563;
+            line-height: 1.5;
+        }
+
+        .logout-btn {
+            display: inline-block;
+            width: 100%;
+            padding: 0.65rem;
+            background-color: #ef4444;
+            color: #ffffff;
+            text-decoration: none;
+            border: none;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        .logout-btn:hover {
+            background-color: #dc2626;
+        }
+    </style>
+</head>
+<body>
+
+<div class="welcome-card">
+    <span class="status-badge">Logged In</span>
+    <h2>Welcome back!</h2>
+    <p>You have successfully signed in to your account.</p>
+
+    <form action="logout" method="post">
+        <button type="submit" class="logout-btn">Log Out</button>
+    </form>
+</div>
+
+</body>
+</html>
